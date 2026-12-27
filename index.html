@@ -1,0 +1,596 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>CBG Construction | General contractor in Casper, Wyoming</title>
+<meta name="description" content="General contractor in Casper, Wyoming. Kitchens, decks, additions, remodeling and home repair.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#070b16">
+<meta property="og:type" content="website">
+<meta property="og:title" content="CBG Construction">
+<meta property="og:description" content="General contractor in Casper, Wyoming. Kitchens, decks, additions and repairs.">
+<meta property="og:url" content="https://josiahseal.github.io/cbg-construction/">
+<meta property="og:image" content="https://josiahseal.github.io/cbg-construction/img/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="img/cbg-mark-light.svg" type="image/svg+xml">
+<!-- GATE: phone or mouse, decided once. If the engine never runs, "js" comes off and the whole page shows, finished. -->
+<script>(function(d,w){var c=d.classList;c.add('js');c.add(w.innerWidth>=900&&w.matchMedia('(hover:hover) and (pointer:fine)').matches?'fine':'lite');w.addEventListener('DOMContentLoaded',function(){if(!w.__engine)c.remove('js')})})(document.documentElement,window)</script>
+<link rel="preload" as="image" href="img/house-m.webp" media="(max-width:719px)" fetchpriority="high">
+<link rel="preload" as="image" href="img/house.webp" media="(min-width:720px)" fetchpriority="high">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alumni+Sans:wght@800;900&family=Commissioner:wght@400;600&display=swap">
+<style>
+:root{
+  --ground:#070b16; --raise:#111a2e; --ink:#fbf7ef; --ink-2:#b9c3d6;
+  --trim:#ece5d8; --coal:#0b101c; --coal-2:#4a5162;
+  --blue:#1d5be6; --blue-lit:#7fabff; --deep:#0438a4; --on-blue:#fff;
+  --line:rgba(170,195,255,.2); --line-d:rgba(11,16,28,.2); --hold:#1b2740; --veil:rgba(3,5,11,.78);
+  --disp:"Alumni Sans","Arial Narrow",Impact,system-ui,sans-serif;
+  --body:"Commissioner",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  --ease:cubic-bezier(.16,.84,.24,1);
+  --gut:clamp(1rem,5vw,4.5rem); --side:max(var(--gut),(100vw - 80rem)/2);
+  --head:3.75rem; --dock:0px;
+}
+*,*::before,*::after{box-sizing:border-box}
+[hidden]{display:none!important}
+html{-webkit-text-size-adjust:100%;scroll-padding-top:var(--head);background:var(--ground)}
+.ready{scroll-behavior:smooth}
+body{margin:0;background:var(--ground);color:var(--ink);font:400 1.0625rem/1.5 var(--body);
+  -webkit-font-smoothing:antialiased;padding-bottom:var(--dock);overflow-x:clip}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+h1,h2,h3,p,figure,blockquote,ul,dl,dd{margin:0;padding:0}
+h1,h2,h3,.big{font-family:var(--disp);font-weight:900;line-height:.82;letter-spacing:-.005em;text-transform:uppercase}
+h2{font-size:clamp(3.75rem,18vw,8.5rem)}
+:focus-visible{outline:3px solid var(--blue-lit);outline-offset:3px}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:3rem;padding:.75rem 1.4rem;border:1.5px solid currentColor;
+  border-radius:.25rem;background:none;color:inherit;font:600 1.0625rem/1.1 var(--body);text-decoration:none;cursor:pointer;white-space:nowrap}
+.btn--go{background:var(--blue);border-color:var(--blue);color:var(--on-blue)}
+.fine .btn{transition:background-color .2s,color .2s}
+.fine .btn:hover{background:var(--ink);color:var(--ground)}
+.fine .btn--go:hover{background:#2f6cf5;color:#fff}
+
+/* HEADER */
+.head{position:sticky;top:0;z-index:30;height:var(--head);display:flex;align-items:center;justify-content:space-between;gap:.75rem;
+  padding-inline:var(--gut);background:var(--ground)}
+.head::after{content:"";position:absolute;inset:auto 0 0 0;height:2px;background:var(--blue)}
+.logo{display:flex;align-items:center;gap:.5rem;min-height:2.75rem;text-decoration:none}
+.logo img:first-child{width:auto;height:2.6rem}
+.logo img:last-child{width:clamp(8.2rem,37vw,11rem);height:auto}
+.head__r{display:flex;align-items:center;gap:1.25rem}
+.tel{font:800 1.4rem/1 var(--disp);letter-spacing:.01em;text-decoration:none;white-space:nowrap;min-height:2.75rem;display:flex;align-items:center}
+.head .btn{display:none}
+.fine .head .btn{display:inline-flex;min-height:2.6rem;padding:.4rem 1.1rem}
+.fine .tel{font-size:1.75rem}
+
+/* SCENES: sky plate, the word, then the work cut out in front of it */
+.scene{position:relative;overflow:hidden;container-type:inline-size;aspect-ratio:var(--am);background:#3f8fe0;isolation:isolate}
+.scene img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.scene picture{display:contents}
+.scene__cut{z-index:2;pointer-events:none}
+.word{position:absolute;z-index:1;inset-inline:0;text-align:center;top:var(--ym);font-size:calc(var(--fm)*1cqi);line-height:.76;color:var(--ink);white-space:nowrap}
+.word span{display:block}
+.scene__foot{position:absolute;z-index:3;inset:auto 0 0 0;padding:7rem var(--side) 1.75rem;background:linear-gradient(180deg,rgba(7,11,22,0),rgba(7,11,22,.8) 48%,var(--ground))}
+.scene__foot p{font-size:1.1875rem;line-height:1.35;max-width:32ch}
+.js .word .up{transform:translate3d(0,60%,0);opacity:0}
+.js .in .word .up,.js .in.word .up{transform:none;opacity:1;transition:transform 1.15s var(--ease),opacity .5s linear}
+.js .in .word .up:nth-child(2){transition-delay:.12s}
+
+/* FIRST SCREEN */
+.hero .kick{position:absolute;z-index:3;inset-inline:0;top:5.6cqi;text-align:center;font:800 calc(10.4*1cqi)/.8 var(--disp);letter-spacing:.012em;text-transform:uppercase;color:var(--ink)}
+.hero .scene__foot{padding-top:5.5rem;padding-bottom:1rem}
+.lite .hero__go{display:none}
+.stars{display:flex;align-items:center;gap:.6rem;font-weight:600}
+.stars b{font:900 2.5rem/.8 var(--disp)}
+.hero__line{margin-top:.5rem}
+.hero .scene__foot p,.ask>p{max-width:none!important}
+.hero__go{display:flex;gap:.625rem;margin-top:1rem}
+.hero{aspect-ratio:auto;height:min(159.5vw,100svh - var(--head) - var(--dock))}
+.hero img{object-position:50% 0}
+.hero .up:first-child{font-size:1.07em}.hero .up:last-child{font-size:.86em;margin-top:.05em}
+
+/* BEFORE AND AFTER */
+.ba{padding-top:clamp(3.5rem,9vw,7rem)}
+.ba__top{padding-inline:var(--side);display:grid;gap:.9rem;margin-bottom:1.5rem}
+.ba__top p{color:var(--ink-2)}
+.cmp{--n:54;position:relative;overflow:hidden;container-type:inline-size;touch-action:pan-y;cursor:ew-resize;user-select:none;-webkit-user-select:none;background:var(--hold);aspect-ratio:900/878}
+.cmp img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;pointer-events:none}
+.cmp picture{display:contents}
+.cmp .aft img{clip-path:inset(0 0 0 calc(var(--n)*1%))}
+.cmp__bar{position:absolute;top:0;bottom:0;left:0;width:4px;margin-left:-2px;background:var(--ink);transform:translate3d(calc(var(--n)*1cqi),0,0);pointer-events:none}
+.cmp__bar i{position:absolute;top:58%;left:50%;width:3.5rem;height:3.5rem;margin:-1.75rem;border-radius:50%;background:var(--blue);border:3px solid var(--ink);display:flex;align-items:center;justify-content:space-between;padding:0 .8rem}
+.cmp__bar i::before,.cmp__bar i::after{content:"";width:.55rem;height:.55rem;border:solid #fff;border-width:0 0 3px 3px;transform:rotate(45deg)}
+.cmp__bar i::after{transform:rotate(225deg)}
+.tag{position:absolute;top:.75rem;padding:.4rem .7rem .3rem;background:var(--ground);font:800 1.375rem/1 var(--disp);text-transform:uppercase;letter-spacing:.02em;pointer-events:none}
+.tag--b{left:.75rem}.tag--a{right:.75rem;background:var(--ink);color:var(--ground)}
+.cmp input{position:absolute;inset:auto 0 0 0;width:100%;height:2.75rem;opacity:0;pointer-events:none;margin:0}
+.cmp:has(input:focus-visible){outline:3px solid var(--blue-lit);outline-offset:-3px}
+
+/* MORE WORK */
+.wide{position:relative;margin-top:3px}
+.wide img{width:100%}
+.inside h2{padding:clamp(3rem,7vw,6rem) var(--side) 1.5rem}
+.pair{display:grid;gap:3px;padding-bottom:3px}
+.pair figure{position:relative;overflow:hidden}
+.pair img{width:100%;height:100%;object-fit:cover}
+.pair figure:nth-child(4){aspect-ratio:1.05}
+.pair figure:nth-child(4) img{object-position:50% 30%}
+.wide figcaption,.pair figcaption{position:absolute;left:0;bottom:0;background:var(--ground);padding:.6rem 1rem .4rem var(--gut);font:900 clamp(2rem,9vw,3.5rem)/.9 var(--disp);text-transform:uppercase}
+
+/* THE WALL: his siding carries the list, his trim board and river stone close it */
+.wall{color:var(--ink);background:#22451f}
+.wall__in{padding:clamp(3rem,7vw,6rem) var(--side) clamp(5rem,9vw,9rem);background:linear-gradient(180deg,rgba(6,22,8,.5),rgba(6,22,8,.36) 75%,rgba(6,22,8,0) 94%),#22451f url(img/siding.webp) center bottom/cover}
+.jobs{list-style:none;margin-top:1.75rem;border-top:2px solid var(--ink)}
+.jobs a{display:flex;align-items:center;justify-content:space-between;gap:1rem;min-height:3.75rem;padding:.6rem 0 .4rem;border-bottom:1px solid rgba(251,247,239,.4);text-decoration:none;font:900 clamp(2.5rem,11.4vw,4rem)/.86 var(--disp);text-transform:uppercase}
+.jobs a::after{content:"";flex:none;width:.7rem;height:.7rem;border:solid currentColor;border-width:3px 3px 0 0;transform:rotate(45deg);margin-right:.35rem}
+.fine .jobs a{transition:padding-left .35s var(--ease)}
+.fine .jobs a:hover{padding-left:.75rem}
+.wall__sto{height:clamp(9rem,38vw,26rem);background:#7d7268 url(img/stone.webp) center top/cover;position:relative}
+.wall__sto::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(7,11,22,0) 35%,var(--ground))}
+
+/* REVIEWS */
+.rev{position:relative;padding:clamp(1rem,4vw,3rem) var(--side) clamp(4rem,9vw,7rem)}
+.score{display:flex;align-items:flex-end;gap:1rem}
+.score b{font:900 clamp(9rem,46vw,17rem)/.72 var(--disp);letter-spacing:-.02em;color:#5a94ff;padding-top:.06em}
+.score span{font-weight:600;line-height:1.3;padding-bottom:.2rem}
+.q1{margin-top:2.25rem}
+.q1 p{font:900 clamp(3.25rem,15.4vw,7.5rem)/.86 var(--disp);text-transform:uppercase;text-wrap:balance}
+.rev cite{display:block;margin-top:.75rem;font-style:normal;color:var(--blue-lit);font-weight:600}
+.q0{display:block;margin-bottom:.9rem;color:var(--ink-2)}
+.q2{display:grid;gap:1.75rem;margin-top:2.25rem}
+.q2 blockquote{border-top:2px solid var(--blue);padding-top:1rem}
+.q2 p{font-size:1.1875rem;line-height:1.45}
+
+/* DUSTIN */
+.who__t{padding:0 var(--side) 1.5rem}
+.who h2{font-size:clamp(7rem,38.5vw,22rem);line-height:.78;margin-left:-.02em}
+.who p{margin-top:.9rem;font-size:1.1875rem;color:var(--ink-2)}
+.who img{width:100%}
+.ask{padding:2.25rem var(--side) clamp(3rem,8vw,6rem)}
+.ask>p{font-size:1.1875rem;max-width:36ch}
+.num{display:block;margin:1.1rem 0 1.25rem;font:900 min(20.9vw,15rem)/.8 var(--disp);letter-spacing:-.012em;text-decoration:none;white-space:nowrap;color:var(--ink)}
+.ask__go{display:flex;gap:.625rem;flex-wrap:wrap}
+.lite .ask__go .btn{flex:1}
+.facts{display:grid;gap:1.75rem;margin-top:2.75rem}
+.facts h3{font-size:2.125rem;line-height:.9;color:var(--blue-lit);margin-bottom:.6rem}
+.facts p,.facts dl{color:var(--ink)}
+.facts dl div{display:flex;justify-content:space-between;gap:1rem;padding:.45rem 0;border-bottom:1px solid var(--line)}
+.faq{border-top:1px solid var(--line)}
+.faq details{border-bottom:1px solid var(--line)}
+.faq summary{min-height:3.25rem;display:flex;align-items:center;justify-content:space-between;gap:1rem;cursor:pointer;font-weight:600;list-style:none}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font:800 2rem/1 var(--disp);color:var(--blue-lit)}
+.faq details[open] summary::after{content:"\2212"}
+.faq details p{padding-bottom:1rem;color:var(--ink-2)}
+
+/* FOOTER: the logo, large, lit from behind */
+.foot{position:relative;padding:clamp(3.5rem,9vw,6rem) var(--gut) 2.5rem;text-align:center;overflow:hidden;
+  background:#0b1d4d}
+.foot img{width:min(82vw,30rem);margin-inline:auto}
+.foot p{margin-top:2.25rem;color:var(--ink-2);font-size:1rem}
+.foot a{display:inline-block;padding:.7rem 0}
+
+/* BOTTOM BAR: phones only */
+.dock{display:none}
+.lite{--dock:calc(4rem + env(safe-area-inset-bottom,0px))}
+.lite .dock{position:fixed;inset:auto 0 0 0;z-index:35;display:grid;grid-template-columns:1fr 1fr 1.35fr;gap:.5rem;
+  padding:.5rem .625rem calc(.5rem + env(safe-area-inset-bottom,0px));background:var(--ground);border-top:1px solid var(--line)}
+.dock .btn{min-height:3rem;padding:.5rem .25rem}
+
+/* QUOTE CHAT */
+.chat{border:0;padding:0;color:var(--ink);background:var(--ground);width:100%;max-width:none;margin:0;
+  height:var(--vvh,100dvh);max-height:none;position:fixed;inset:var(--vvt,0px) 0 auto 0}
+.chat::backdrop{background:var(--veil)}
+.chat[open]{display:grid;grid-template-rows:auto 1fr auto}
+.fine .chat{inset:0;margin:auto;width:27rem;height:min(40rem,calc(100dvh - 4rem));border-radius:.5rem;border:1px solid var(--line)}
+.chat__top{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.5rem .5rem .5rem 1rem;border-bottom:2px solid var(--blue)}
+.chat__top b{font:900 1.875rem/1 var(--disp);text-transform:uppercase}
+.chat__x{background:none;border:0;padding:0;color:inherit;width:2.75rem;height:2.75rem;display:grid;place-items:center;cursor:pointer;font:400 1.75rem/1 var(--body)}
+.chat__log{overflow-y:auto;overscroll-behavior:contain;padding:1rem;display:flex;flex-direction:column;gap:.5rem}
+.msg{max-width:86%;padding:.65rem .85rem;border-radius:.75rem;line-height:1.4;white-space:pre-line;animation:pop .28s var(--ease) both}
+.msg--bot{background:var(--raise);align-self:flex-start;border-bottom-left-radius:.15rem}
+.msg--me{background:var(--blue);color:var(--on-blue);align-self:flex-end;border-bottom-right-radius:.15rem}
+@keyframes pop{from{opacity:0;transform:translate(0,8px)}to{opacity:1;transform:none}}
+.chips,.acts{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:.25rem}
+.chips .btn{min-height:2.75rem;padding:.5rem .9rem;border-color:var(--line);font-weight:400;background:var(--raise)}
+.chat__foot{padding:.625rem .75rem calc(.625rem + env(safe-area-inset-bottom,0px));border-top:1px solid var(--line);display:grid;gap:.5rem}
+.chat__form{display:grid;grid-template-columns:1fr auto;gap:.5rem}
+.chat__form input{min-height:3rem;padding:.5rem .9rem;border-radius:.25rem;border:1px solid var(--line);background:var(--raise);color:var(--ink);font:400 1rem/1.2 var(--body);width:100%;min-width:0}
+.chat__note{color:var(--ink-2);font-size:.875rem;text-align:center}
+.hp{position:absolute;left:-200vw;width:1px;height:1px;opacity:0}
+
+/* WIDER SCREENS */
+@media (min-width:720px){
+  .scene{aspect-ratio:var(--ad)}
+  .word{top:var(--yd);font-size:calc(var(--fd)*1cqi)}
+  .hero{aspect-ratio:auto;height:min(67.5vw,100svh - var(--head) - var(--dock))}
+  .hero .kick{font-size:calc(4.4*1cqi);top:3.4cqi}
+  .hero h1 .up{display:inline-block;font-size:1em!important;margin:0!important}
+  .scene__foot p{font-size:1.375rem}
+  .hero .scene__foot{padding-top:4rem;padding-bottom:2rem;display:grid;grid-template-columns:1fr auto;align-items:end;column-gap:3rem}
+  .hero__line,.stars{grid-column:1}
+  .hero__go{grid-column:2;grid-row:1/3}
+  .ba__top{grid-template-columns:1fr auto;align-items:end}
+  .ba{padding-top:clamp(2.5rem,4vw,4rem)}
+  .ba__top br{display:none}
+  .cmp img{object-position:50% 100%}
+  .cmp{aspect-ratio:auto;height:min(52.7vw,52.7rem,100svh - 14rem);min-height:24rem;max-width:100rem;margin-inline:auto}
+  .pair{grid-template-columns:7fr 5fr;grid-auto-rows:clamp(18rem,38vw,38rem)}
+  .pair figure:nth-child(4){aspect-ratio:auto}
+  .who__t{display:flex;align-items:flex-end;justify-content:space-between;gap:2rem}
+  .jobs{display:grid;grid-template-columns:1fr 1fr;column-gap:3.5rem}
+  .rev{display:grid;grid-template-columns:auto 1fr;column-gap:clamp(2rem,6vw,6rem);align-items:start}
+  .score{flex-direction:column;align-items:flex-start}
+  .q1{margin-top:0}
+  .q2{grid-column:1/-1;grid-template-columns:1fr 1fr;gap:3rem;margin-top:3.5rem}
+  .facts{grid-template-columns:1fr 1fr 1.2fr;gap:3.5rem;margin-top:4rem}
+}
+@media (prefers-reduced-motion:reduce){
+  .js .word .up{transform:none;opacity:1;transition:none!important}
+  .msg{animation:none}
+  .ready{scroll-behavior:auto}
+}
+</style>
+</head>
+<body>
+
+<header class="head">
+  <a class="logo" href="#top" aria-label="CBG Construction, top of page"><img src="img/cbg-mark-dark.svg" width="556" height="512" alt=""><img src="img/cbg-name-dark.svg" width="802" height="100" alt="CBG Construction"></a>
+  <div class="head__r"><a class="tel" href="tel:+13072589336">(307) 258-9336</a><a class="btn btn--go" href="#contact" data-quote>Free quote</a></div>
+</header>
+
+<main id="top">
+  <section class="scene hero" data-in style="--am:900/1436;--ad:1600/1080;--ym:23cqi;--fm:37;--yd:10.6cqi;--fd:17">
+    <picture><source media="(min-width:720px)" srcset="img/house-sky.webp"><img src="img/house-m-sky.webp" width="900" height="1436" alt=""></picture>
+    <h1><span class="kick">General contractor</span> <span class="word"><span class="up">Casper</span> <span class="up">Wyoming</span></span></h1>
+    <picture><source media="(min-width:720px)" srcset="img/house.webp"><img class="scene__cut" src="img/house-m.webp" width="900" height="1436" fetchpriority="high" alt="A finished house with green siding, cream trim and river stone under a blue sky"></picture>
+    <div class="scene__foot">
+      <p class="stars"><b>5.0</b> 34 Google reviews</p>
+      <p class="hero__line">Kitchens, decks, additions and repairs. Ask for Dustin.</p>
+      <div class="hero__go"><a class="btn btn--go" href="#contact" data-quote>Free quote</a><a class="btn" href="#work">See the work</a></div>
+    </div>
+  </section>
+
+  <section class="ba" id="work">
+    <div class="ba__top"><h2>Same wall, <br>fresh trim</h2><p>Drag across the photo.</p></div>
+    <div class="cmp" id="cmp">
+      <picture><source media="(min-width:720px)" srcset="img/before.webp"><img src="img/before-m.webp" width="900" height="878" loading="lazy" alt="Before: the wall with old red trim, partly scraped"></picture>
+      <picture class="aft"><source media="(min-width:720px)" srcset="img/after.webp"><img src="img/after-m.webp" width="900" height="878" loading="lazy" alt="After: the same wall with clean cream trim"></picture>
+      <span class="tag tag--b">Before</span><span class="tag tag--a">After</span>
+      <span class="cmp__bar"><i></i></span>
+      <input type="range" min="0" max="100" value="54" aria-label="Compare before and after">
+    </div>
+  </section>
+
+  <section class="scene" data-in style="--am:900/1190;--ad:1920/1310;--ym:15.5%;--fm:47;--yd:9%;--fd:30">
+    <picture><source media="(min-width:720px)" srcset="img/deck-sky.webp"><img src="img/deck-m-sky.webp" width="900" height="1190" loading="lazy" alt=""></picture>
+    <h2 class="word"><span class="up">Decks</span></h2>
+    <picture><source media="(min-width:720px)" srcset="img/deck.webp"><img class="scene__cut" src="img/deck-m.webp" width="900" height="1190" loading="lazy" alt="A new raised deck with white posts, black balusters and gray stairs"></picture>
+    <div class="scene__foot"><p>Stairs, rails and covers.</p></div>
+  </section>
+
+  <figure class="wide">
+    <picture><source media="(min-width:720px)" srcset="img/pergola.webp"><img src="img/pergola-m.webp" width="900" height="600" loading="lazy" alt="Pergola posts and beams with Wyoming hills behind"></picture>
+    <figcaption>Pergolas</figcaption>
+  </figure>
+
+  <section class="inside">
+    <h2>Kitchens and cabinets</h2>
+    <div class="pair">
+      <figure><img src="img/kitchen.webp" width="910" height="640" loading="lazy" alt="Blue-green kitchen cabinets, tile backsplash and a new sink under a window"></figure>
+      <figure><img src="img/cabinets.webp" width="960" height="470" loading="lazy" alt="Knotty wood wall cabinets around a kitchen window"></figure>
+      <figure><img src="img/gate.webp" width="1300" height="836" loading="lazy" alt="A new cedar double gate with black hinges"><figcaption>Fences and gates</figcaption></figure>
+      <figure><img src="img/doors.webp" width="900" height="1262" loading="lazy" alt="White double patio doors opening onto a deck"><figcaption>Doors and windows</figcaption></figure>
+    </div>
+  </section>
+
+  <section class="wall">
+    <div class="wall__in">
+      <h2>And the rest of the house</h2>
+      <ul class="jobs">
+        <li><a href="#contact" data-quote="Bathroom">Bathrooms</a></li>
+        <li><a href="#contact" data-quote="Basement finishing">Basements</a></li>
+        <li><a href="#contact" data-quote="Room addition">Room additions</a></li>
+        <li><a href="#contact" data-quote="Drywall and paint">Drywall and paint</a></li>
+        <li><a href="#contact" data-quote="Exterior paint">Exterior paint</a></li>
+        <li><a href="#contact" data-quote="Siding">Siding</a></li>
+        <li><a href="#contact" data-quote="Finish carpentry">Finish carpentry</a></li>
+        <li><a href="#contact" data-quote="Home repair">Home repair</a></li>
+      </ul>
+    </div>
+    <div class="wall__sto"></div>
+  </section>
+
+  <section class="rev">
+    <p class="score"><b>5.0</b><span>34 reviews<br>on Google</span></p>
+    <blockquote class="q1"><span class="q0">From CBG customers</span><p>“He is my 1st call if I need any home repairs.”</p><cite>Amanda Stanford</cite></blockquote>
+    <div class="q2">
+      <blockquote><p>“…he explained everything to me on how and why and the cost of different options.”</p><cite>Dylan Wimber</cite></blockquote>
+      <blockquote><p>“…his prices are really reasonable, he has a great work ethic…”</p><cite>Shelley LeClere</cite></blockquote>
+    </div>
+  </section>
+
+  <section class="who">
+    <div class="who__t"><h2>Dustin</h2><p>Owner, CBG Construction. Look for the black truck.</p></div>
+    <picture><source media="(min-width:720px)" srcset="img/truck.webp"><img src="img/truck-m.webp" width="1100" height="642" loading="lazy" alt="The black CBG Construction truck at sunset, logo on the door"></picture>
+  </section>
+
+  <section class="ask" id="contact">
+    <p>Tell Dustin what you need done.</p>
+    <a class="num" href="tel:+13072589336">307-258-9336</a>
+    <div class="ask__go"><a class="btn btn--go" href="sms:+13072589336" data-quote>Free quote</a><a class="btn" href="sms:+13072589336">Text</a></div>
+    <div class="facts">
+      <div><h3>Hours</h3><dl><div><dt>Mon to Fri</dt><dd>7 AM to 4:30 PM</dd></div><div><dt>Saturday</dt><dd>10 AM to 3 PM</dd></div><div><dt>Sunday</dt><dd>Closed</dd></div></dl></div>
+      <div><h3>30 miles around Casper</h3><p>Bar Nunn, Mills, Evansville, Hartrandt, Allendale, Mountain View, Homa Hills, Red Butte, Alcova, Powder River and Midwest.</p></div>
+      <div class="faq">
+        <details><summary>Licensed and insured?</summary><p>Yes. License [License number].</p></details>
+        <details><summary>Do you take small repairs?</summary><p>Yes. Handyman work and home repair, not only remodels.</p></details>
+        <details><summary>What does a quote cost?</summary><p>Nothing. Tell Dustin the job and he takes it from there.</p></details>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <img src="img/cbg-logo-dark.svg" width="816" height="650" loading="lazy" alt="CBG Construction">
+  <p>General contractor, Casper, Wyoming<br><a href="tel:+13072589336">(307) 258-9336</a> · [Email]</p>
+</footer>
+
+<nav class="dock" aria-label="Quick contact">
+  <a class="btn" href="tel:+13072589336">Call</a>
+  <a class="btn" href="sms:+13072589336">Text</a>
+  <a class="btn btn--go" href="#contact" data-quote>Free quote</a>
+</nav>
+
+<dialog class="chat" id="chat" aria-labelledby="chatTitle">
+  <div class="chat__top"><b id="chatTitle">Free quote</b><button class="chat__x" type="button" aria-label="Close" data-close>×</button></div>
+  <div class="chat__log" id="chatLog" aria-live="polite"></div>
+  <div class="chat__foot">
+    <form class="chat__form" id="chatForm" autocomplete="on">
+      <input id="chatIn" name="answer" type="text" enterkeyhint="send" aria-label="Your answer">
+      <input class="hp" name="company" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <button class="btn btn--go" type="submit">Send</button>
+    </form>
+    <button class="btn" id="chatNow" type="button" hidden>Send it now</button>
+    <p class="chat__note">No price is given here. Dustin quotes after hearing about the job.</p>
+  </div>
+</dialog>
+
+<!-- ENGINE: words rise once, the wall compares. Nothing is tied to the scroll. -->
+<script>
+(function () {
+  "use strict";
+  window.__engine = 1;
+  var root = document.documentElement, RM = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  addEventListener("load", function () { requestAnimationFrame(function () { root.classList.add("ready"); }); });
+
+  /* 1. the word rises from behind the work, once its cutout is there to hide it */
+  var sc = [].slice.call(document.querySelectorAll("[data-in]"));
+  var font = Promise.race([   /* the real letters first, so the word never changes width once it is up; 1.2 s at most */
+    document.fonts && document.fonts.load ? document.fonts.load('900 40px "Alumni Sans"', "CASPER").catch(function () {}) : 0,
+    new Promise(function (ok) { setTimeout(ok, 1200); })
+  ]);
+  function rise(el) {
+    var cut = el.querySelector(".scene__cut"), go = function () { font.then(function () { requestAnimationFrame(function () { el.classList.add("in"); }); }); };
+    if (cut.complete) return go();
+    cut.addEventListener("load", go, { once: true }); cut.addEventListener("error", go, { once: true });
+  }
+  rise(sc[0]);
+  if (RM || !("IntersectionObserver" in window)) sc.forEach(rise);
+  else {
+    var io = new IntersectionObserver(function (es) { es.forEach(function (e) { if (e.isIntersecting) { rise(e.target); io.unobserve(e.target); } }); }, { rootMargin: "0px 0px -38% 0px" });
+    sc.slice(1).forEach(function (el) { io.observe(el); });
+  }
+
+  /* 2. before and after: drag anywhere on the photo; arrow keys work too */
+  var c = document.getElementById("cmp"), r = c.querySelector("input"), touched = false, box = null, raf = 0, want = 54, now = 54;
+  function set(n) { now = n; c.style.setProperty("--n", n.toFixed(2)); }
+  function paint() { raf = 0; set(want); r.value = want; }
+  function to(x) { want = Math.max(0, Math.min(100, (x - box.left) / box.width * 100)); if (!raf) raf = requestAnimationFrame(paint); }
+  c.addEventListener("pointerdown", function (e) { touched = true; box = c.getBoundingClientRect(); try { c.setPointerCapture(e.pointerId); } catch (x) {} to(e.clientX); });
+  c.addEventListener("pointermove", function (e) { if (box) to(e.clientX); });
+  ["pointerup", "pointercancel", "lostpointercapture"].forEach(function (t) { c.addEventListener(t, function () { box = null; }); });
+  r.addEventListener("input", function () { touched = true; set(+r.value); });
+  /* one slow sweep the first time it is on screen, to show that it moves */
+  if (!RM && "IntersectionObserver" in window) {
+    set(100);
+    var o = new IntersectionObserver(function (es) {
+      if (!es[0].isIntersecting) return; o.disconnect();
+      var t0 = 0; requestAnimationFrame(function f(t) {
+        if (touched) return; t0 = t0 || t; var p = Math.min(1, (t - t0) / 1700), q = p < .5 ? 4 * p * p * p : 1 - Math.pow(-2 * p + 2, 3) / 2;
+        set(100 - 50 * q); if (p < 1) requestAnimationFrame(f);
+      });
+    }, { threshold: .55 });
+    o.observe(c);
+  }
+})();
+</script>
+
+<!-- QUOTE CHAT: scripted, not AI. If this script fails every quote button is a plain link. -->
+<script>
+(function () {
+  "use strict";
+  var CHAT = {
+    owner: "CBG Construction",
+    phone: "+13072589336",
+    text: true,                   /* false if this number cannot take texts */
+    email: "",
+    endpoint: "",                 /* empty = demo: the visitor's own text app opens, prewritten */
+    extra: {},
+    answers: [
+      { match: /licen[sc]e|insur|bond/i, say: "Yes, licensed and insured." },
+      { match: /price|cost|how much|estimate|charge/i, say: "I cannot give a price here. The quote costs nothing. Dustin needs to hear about the job first." },
+      { match: /hour|open|weekend|saturday|sunday|when are you/i, say: "Monday to Friday 7 AM to 4:30 PM. Saturday 10 AM to 3 PM. Closed Sunday." },
+      { match: /where|area|town|far|travel|mills|bar nunn|evansville|alcova|midwest|powder river/i, say: "Casper and about 30 miles around it." },
+      { match: /small|repair|handyman|fix/i, say: "Yes. Small repairs are fine, not only remodels." },
+      { match: /deck|fence|gate|pergola|kitchen|bath|basement|addition|drywall|paint|door|window|cabinet|carpent|fram|sid|roof/i, say: "Yes, that is on the list of work CBG does. Send the job and Dustin will get back to you about it." }
+    ],
+    hello: "Hi, this is the quote helper for CBG Construction. A few quick questions, then Dustin has what he needs to quote it.",
+    steps: [
+      { key: "job",   ask: "What do you need done?", chips: ["Kitchen or bath", "Deck or pergola", "Room addition", "Fence or gate", "Home repair", "Something else"] },
+      { key: "phone", ask: "Best number to reach you?", type: "tel", auto: "tel" },
+      { key: "town",  ask: "What town is it in?", chips: ["Casper", "Bar Nunn", "Mills", "Evansville"], auto: "address-level2" },
+      { key: "when",  ask: "How soon?", chips: ["As soon as possible", "Next few months", "Just pricing it"] },
+      { key: "name",  ask: "Last one. Your name?", auto: "name" }
+    ]
+  };
+
+  var dlg = document.getElementById("chat"), log = document.getElementById("chatLog"),
+      form = document.getElementById("chatForm"), input = document.getElementById("chatIn"),
+      now = document.getElementById("chatNow");
+  var LITE = document.documentElement.classList.contains("lite");
+  var THUMB = matchMedia("(hover: none) and (pointer: coarse)").matches;   /* a real phone or tablet, whatever the window width */
+  var NICE = CHAT.phone.replace(/^\+1(\d{3})(\d{3})(\d{4})$/, "($1) $2-$3");
+  var FIRST = CHAT.steps[0].key;
+  var ASK = "I have a question", BACK = "Get a free quote instead", MAXQ = 10;
+  var ans = {}, at = 0, done = false, opener = null, mode = "quote", asked = [], busy = false;
+
+  function say(text, who) {
+    var m = document.createElement("div");
+    m.className = "msg msg--" + (who || "bot"); m.textContent = text;
+    log.appendChild(m); log.scrollTop = log.scrollHeight; return m;
+  }
+  function clearChips() { var old = log.querySelector(".chips"); if (old) old.remove(); }
+  function chips(list) {
+    var box = document.createElement("div"); box.className = "chips";
+    list.forEach(function (label) {
+      var b = document.createElement("button"); b.type = "button"; b.className = "btn"; b.textContent = label;
+      b.addEventListener("click", function () { take(label); });
+      box.appendChild(b);
+    });
+    log.appendChild(box); log.scrollTop = log.scrollHeight;
+  }
+  function link(label, href, go) {
+    var a = document.createElement("a"); a.className = "btn" + (go ? " btn--go" : ""); a.href = href; a.textContent = label; return a;
+  }
+  function acts(list) {                        /* a row of real links: these stay in the conversation */
+    var box = document.createElement("div"); box.className = "acts";
+    list.forEach(function (el) { box.appendChild(el); });
+    log.appendChild(box); log.scrollTop = log.scrollHeight;
+  }
+  function ask() {
+    while (at < CHAT.steps.length && ans[CHAT.steps[at].key]) at++;   /* skip what a button already answered */
+    if (at >= CHAT.steps.length) return finish();
+    var s = CHAT.steps[at];
+    say(s.ask);
+    var list = (s.chips || []).slice();
+    if (CHAT.answers.length && at === 0) list.push(ASK);
+    if (list.length) chips(list);
+    input.type = s.type || "text"; input.inputMode = s.type === "tel" ? "tel" : "text";
+    input.autocomplete = s.auto || "off"; input.value = "";
+    if (!LITE && dlg.open) input.focus();     /* on a phone, do not throw the keyboard over the chips */
+  }
+  function take(value) {
+    var s = CHAT.steps[at]; value = String(value).trim().slice(0, 200);
+    if (done || busy || !value) return;
+    if (mode === "ask" || (CHAT.answers.length && value === ASK)) return question(value);
+    if (!s) return;
+    if (s.type === "tel") {
+      var d = value.replace(/\D/g, ""); if (d.length === 11 && d.charAt(0) === "1") d = d.slice(1);
+      if (d.length < 7 && /[a-z]{3}/i.test(value) && asked.length < MAXQ) { question(value); return ask(); }   /* a question typed where the number goes */
+      if (d.length !== 10) { say("That number looks short. Ten digits, area code first."); return; }
+      value = "(" + d.slice(0, 3) + ") " + d.slice(3, 6) + "-" + d.slice(6);
+      now.hidden = false;                     /* once we can call them back, they can stop any time */
+    }
+    clearChips();
+    say(value, "me"); ans[s.key] = value; at++;
+    if (s.urgent && s.urgent.test(value)) {   /* an emergency gets the phone, not more questions */
+      say("If it is getting worse, call now. You can still finish this too.");
+      acts([link("Call " + NICE, "tel:" + CHAT.phone, true)]);
+    }
+    ask();
+  }
+  /* Question mode. Only runs when CHAT.answers has items. Preloaded answers, no server. */
+  function plainBox() { input.type = "text"; input.inputMode = "text"; input.autocomplete = "off"; input.value = ""; if (!LITE && dlg.open) input.focus(); }
+  function question(text) {
+    clearChips(); say(text, "me"); plainBox();
+    if (text === BACK) { mode = "quote"; return ask(); }
+    if (text === ASK) { mode = "ask"; say("Ask away. I am an automated helper for " + CHAT.owner + ". I cannot give a price."); return chips([BACK]); }
+    if (asked.length >= MAXQ) {
+      say("That is as many as I can answer here. " + CHAT.owner + " can tell you the rest.");
+      acts([link("Call " + NICE, "tel:" + CHAT.phone, true)]); return chips([BACK]);
+    }
+    var hit = "";
+    CHAT.answers.some(function (x) { if (x.match.test(text)) { hit = x.say; return true; } return false; });
+    asked.push(text);
+    if (hit) say(hit);
+    else { say("I don't have that one. " + CHAT.owner + " can tell you."); acts([link("Call " + NICE, "tel:" + CHAT.phone, true)]); }
+    if (mode === "ask" && !done) chips([BACK]);
+    log.scrollTop = log.scrollHeight;
+  }
+  function summary() {
+    var lines = ["Quote request from the website"];
+    CHAT.steps.forEach(function (s) { if (ans[s.key]) lines.push(s.key.charAt(0).toUpperCase() + s.key.slice(1) + ": " + ans[s.key]); });
+    return lines.join("\n");
+  }
+  function handOff(lead) {                    /* no server, or the send failed: the visitor sends it themselves. Always leaves links. */
+    var text = summary(), body = encodeURIComponent(text), row = [];
+    var sms = CHAT.text && THUMB ? "sms:" + CHAT.phone + "?&body=" + body : "";
+    if (sms) row.push(link("Open the text", sms, true));
+    if (CHAT.email) row.push(link("Email it", "mailto:" + CHAT.email + "?subject=" + encodeURIComponent("Quote request") + "&body=" + body, !sms));
+    if (navigator.clipboard) {
+      var c = document.createElement("button"); c.type = "button"; c.className = "btn"; c.textContent = "Copy it";
+      c.addEventListener("click", function () { navigator.clipboard.writeText(text).then(function () { c.textContent = "Copied"; }, function () {}); });
+      row.push(c);
+    }
+    row.push(link("Call " + NICE, "tel:" + CHAT.phone, !sms && !CHAT.email));
+    if (sms) say(lead + " Your text is written. Press send in your messages.");
+    else { say(lead + " Here is your request:"); say(text); say((CHAT.email ? "Email it or call " : "Call ") + CHAT.owner + " and they will take it from here."); }
+    acts(row);
+    if (sms) location.href = sms;
+  }
+  function finish() {
+    if (done) return; done = true;
+    now.hidden = true; form.hidden = true; clearChips();
+    if (form.company.value) return;           /* a robot filled the hidden box */
+    if (!CHAT.endpoint) return handOff("Got it.");
+    var wait = say("Sending…");
+    var data = new URLSearchParams(Object.assign({}, CHAT.extra, ans));
+    fetch(CHAT.endpoint, { method: "POST", headers: { "Content-Type": "application/x-www-form-urlencoded", "Accept": "application/json" }, body: data.toString() })
+      .then(function (r) {
+        if (!r.ok) throw 0;
+        wait.textContent = "Sent. " + CHAT.owner + " will call you back.";
+        acts([link("Call " + NICE, "tel:" + CHAT.phone)]);
+      })
+      .catch(function () { wait.textContent = "That did not go through."; handOff("No problem."); });
+  }
+  function openChat(prefill, from) {
+    opener = from || null;
+    if (!dlg.open) { if (dlg.showModal) dlg.showModal(); else dlg.setAttribute("open", ""); }
+    if (done || !log.childElementCount) {     /* fresh conversation */
+      log.textContent = ""; ans = {}; at = 0; done = false; mode = "quote"; form.hidden = false; now.hidden = true;
+      say(CHAT.hello);
+      if (prefill) { ans[FIRST] = prefill; say(prefill, "me"); }
+      ask();
+    } else if (prefill && (ans[FIRST] !== prefill || mode === "ask")) {   /* they tapped a different job: keep what they already told us */
+      clearChips(); mode = "quote"; ans[FIRST] = prefill; say(prefill, "me"); ask();
+    } else if (!LITE) input.focus();
+  }
+  document.addEventListener("click", function (e) {
+    var q = e.target.closest("[data-quote]");
+    if (q) { e.preventDefault(); openChat(q.getAttribute("data-quote"), q); return; }
+    if (e.target.closest("[data-close]") || e.target === dlg) dlg.close();
+  });
+  dlg.addEventListener("close", function () { if (opener) opener.focus(); });
+  form.addEventListener("submit", function (e) { e.preventDefault(); take(input.value); });
+  now.addEventListener("click", finish);
+  /* keep the answer box above the iPhone keyboard */
+  if (window.visualViewport) {
+    var fit = function () {
+      if (!dlg.open) return;
+      dlg.style.setProperty("--vvh", visualViewport.height + "px");
+      dlg.style.setProperty("--vvt", visualViewport.offsetTop + "px");
+      log.scrollTop = log.scrollHeight;
+    };
+    visualViewport.addEventListener("resize", fit); visualViewport.addEventListener("scroll", fit);
+    dlg.addEventListener("toggle", fit);
+  }
+})();
+</script>
+</body>
+</html>
